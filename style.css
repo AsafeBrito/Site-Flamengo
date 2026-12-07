@@ -1,0 +1,30 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+}
+
+.cabecalho {
+    background-color: #cc0000;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border: 2px solid black;
+    margin-bottom: 10px;
+}
+
+.conteudo {
+    background-color: white;
+    padding: 15px;
+    border: 1px solid black;
+    margin-bottom: 10px;
+}
+
+.conteudo h2 {
+    color: #cc0000;
+}
